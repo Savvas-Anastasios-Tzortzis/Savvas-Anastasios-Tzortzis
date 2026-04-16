@@ -1,16 +1,18 @@
 ## Hi there 👋
 
-<!--
-**Savvas-Anastasios-Tzortzis/Savvas-Anastasios-Tzortzis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Savvas,
 
-Here are some ideas to get you started:
+High School Student | Aspiring Computer Scientist | Motorsport Tech Enthusiast 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a high school student with a deep passion for Computer Science and its transformative role in the world of Motorsport.
+
+My goal is to bridge the gap between software engineering and high-performance racing, exploring how data and code can push the limits of speed and efficiency on the track.
+
+I’m currently focused on mastering the fundamentals of programming and embedded systems.
+
+I am passionate about telemetry, real-time data analysis, and automotive engineering.
+
+
+⚡ Fun Fact:
+
+My code has a better "0 to 100" than an F1 car. Zero to 100 bugs in roughly 2.4 seconds. 🏎️💨
